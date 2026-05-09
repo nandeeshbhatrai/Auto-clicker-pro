@@ -1,4 +1,3 @@
-autoclicker.exe
 # Auto Clicker for Windows
 
 A lightweight, open-source auto clicker and macro editor written in Go for Windows.
@@ -65,6 +64,9 @@ Example:
   "quit_hotkey": "F9"
 }
 ```
+
+## Direct download
+https://github.com/nandeeshbhatrai/Auto-clicker-pro/releases
 
 ## Build
 
